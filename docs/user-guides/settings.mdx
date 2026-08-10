@@ -34,7 +34,7 @@ When uploading a large vault in a `.zip` archive (over 300 MB), the system autom
 </Card>
 
 ### Exporting Vault
-In the export dialog, you can choose exactly what to package into the zip archive:
+In the export dialog, you can select exactly what to package into the zip archive:
 * Only markdown text files (`.md`).
 * Only media files and attachments (`assets/`).
 * Full backup (Text + Media).
@@ -67,7 +67,7 @@ To edit files locally using your favorite desktop editor (Obsidian, VS Code, Log
 ### Step 2: Configure the Local Agent
 1. In your project workspace directory on your PC, find the `_sync_mcp/config.template.json` file.
 2. Duplicate it and rename the copy to `_sync_mcp/config.json` (this file is ignored in Git and will not leak public credentials).
-3. Open it in a editor and configure the fields:
+3. Open it in an editor and configure the fields:
    ```json
    {
      "STRATANOTE_SERVER_URL": "http://localhost:3001",
@@ -149,7 +149,7 @@ The **"Templates"** tab (available to users with **Owner**, **Admin**, and **Edi
 
 ### Account Directory Isolation & Safety
 * **Path Structure:** Each user's templates are isolated in the filesystem under `Templates/<username>/` to prevent name conflicts.
-* **Access Control:** Non-admin users can strictly only view, edit, or comment on templates inside their own personal directory. Accessing other users' directories via direct URL hashes or API requests is blocked by the backend, returning `403 Forbidden` and gracefully returning the client back to safety.
+* **Access Control:** Non-admin users can view, edit, or comment on templates only inside their own personal directory. The backend blocks attempts to reach other users' directories through direct URL hashes or API requests, returns `403 Forbidden`, and routes the client back to a safe view.
 
 ### Automatic I18n Templates Seeding
 When a user logs in for the first time, the server automatically generates 4 default templates (`Daily Note.md`, `Meeting Notes.md`, `Book Summary.md`, `Project Plan.md`). The template texts and names are automatically localized based on the system's default language (configured by the Superadministrator).
