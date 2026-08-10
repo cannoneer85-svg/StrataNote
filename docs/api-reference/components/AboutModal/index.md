@@ -1,6 +1,7 @@
 ---
-title: "AboutModal Module"
+title: "AboutModal diagnostic dialog component module"
 sidebarTitle: "AboutModal"
+description: "API reference for the AboutModal component module, the diagnostic dialog showing current StrataNote build tags, license info, and update history."
 ---
 
 [**API Reference**](/api-reference/index)

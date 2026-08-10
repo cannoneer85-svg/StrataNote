@@ -1,6 +1,7 @@
 ---
-title: "Date Utilities Module"
+title: "Date and Moscow time formatting utilities module"
 sidebarTitle: "date"
+description: "API reference for the date utilities module, StrataNote helpers that format SQLite UTC timestamps into localized Moscow timezone display strings."
 ---
 
 [**API Reference**](/api-reference/index)

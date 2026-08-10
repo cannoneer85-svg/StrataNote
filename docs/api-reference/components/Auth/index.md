@@ -1,6 +1,7 @@
 ---
-title: "Auth Module"
+title: "Auth login and signup component module"
 sidebarTitle: "Auth"
+description: "API reference for the Auth component module, StrataNote login and signup forms handling credential submission and active session validation checks."
 ---
 
 [**API Reference**](/api-reference/index)

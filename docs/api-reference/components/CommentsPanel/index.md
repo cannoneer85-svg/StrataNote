@@ -1,6 +1,7 @@
 ---
-title: "CommentsPanel Module"
+title: "CommentsPanel comments popover component module"
 sidebarTitle: "CommentsPanel"
+description: "API reference for the CommentsPanel component module, StrataNote side popover that manages replies, quoted selections, and comment approvals."
 ---
 
 [**API Reference**](/api-reference/index)

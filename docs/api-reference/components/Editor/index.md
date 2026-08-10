@@ -1,6 +1,7 @@
 ---
-title: "Editor Module"
+title: "Editor Markdown component module reference"
 sidebarTitle: "Editor"
+description: "API reference for the Editor component module, StrataNote CodeMirror 6 Markdown editor with custom syntax highlighting plugins and scroll sync."
 ---
 
 [**API Reference**](/api-reference/index)

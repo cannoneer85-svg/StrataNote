@@ -1,6 +1,7 @@
 ---
-title: "DiffViewer Module"
+title: "DiffViewer note version comparison component module"
 sidebarTitle: "DiffViewer"
+description: "API reference for the DiffViewer component module, showing added and removed lines when comparing two versions of a StrataNote Markdown note."
 ---
 
 [**API Reference**](/api-reference/index)
