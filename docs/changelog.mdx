@@ -8,14 +8,10 @@ description: "Release notes and version history for StrataNote, tracking new fea
 ## [1.16.0] - 2026-08-04
 ### Document Ownership Transfer for Administrators
 
-- Added PUT /api/notes/owner API endpoint enabling System Administrators to reassign document or folder ownership (created_by) to any registered user or back to \
-- External
-- System\.
+- Added PUT /api/notes/owner API endpoint enabling System Administrators to reassign document or folder ownership (created_by) to any registered user or back to "External System".
 - Added recursive ownership transfer option for directories, updating all nested subfiles and subfolders in a single action.
 - Created ChangeOwnerModal modal dialog with user selection dropdown, loading indicators, and safe error handling.
-- Integrated \
-- Change
-- Owner\ actions in the sidebar explorer hover controls (for Admins), Version History drawer header, and editor footer.
+- Integrated "Change Owner" actions in the sidebar explorer hover controls (for Admins), Version History drawer header, and editor footer.
 - Optimized sidebar item hover controls with high-contrast icon styling across all themes (Dark Purple, Soft Light, Clean Light, Nord Dark).
 - Added real-time WebSocket broadcasting (note:owner_changed) to synchronize document permissions dynamically across all active client sessions.
 - Updated user guide documentation (docs/user-guides/collaboration.mdx).
@@ -126,10 +122,8 @@ description: "Release notes and version history for StrataNote, tracking new fea
 
 - Integrated an automatic and manual update checker querying the GitHub API for new releases of StrataNote.
 - Implemented background checking, local caching (1-hour TTL), and an API endpoint /api/version/check to check for updates.
-- Added UI indicators: a pulsing update warning badge in the sidebar footer, a download alert banner in the About dialog, and a manual update checker box in the Settings panel (under the \
-- System\ tab).
-- Preserved native browser text selection when clicking \
-- Comment\ by memoizing the preview container.
+- Added UI indicators: a pulsing update warning badge in the sidebar footer, a download alert banner in the About dialog, and a manual update checker box in the Settings panel (under the "System" tab).
+- Preserved native browser text selection when clicking "Comment" by memoizing the preview container.
 - Added commenting support to CodeMirror Edit mode and Suggestion original/suggested diff views.
 - Cleaned up the release workflow to only push to the public GitHub repository.
 
