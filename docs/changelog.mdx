@@ -22,7 +22,7 @@ description: "Release notes and version history for StrataNote, tracking new fea
 - Added PlantUML rendering engine with 100% offline Java fallback (plantuml.jar) and interactive pan & zoom modal.
 - Introduced Appearance settings tab (Внешний вид) accessible to all user roles (Admin, Editor, Viewer).
 - Added themes: Soft Light Purple (Светлая лаванда), Clean Light, Nord Dark, and classic Dark Purple.
-- Per-user theme preferences stored in browser storage (stratanote_theme_<username>), ensuring authentication screen always stays in default dark-purple style.
+- Per-user theme preferences stored in browser storage (`stratanote_theme_<username>`), ensuring authentication screen always stays in default dark-purple style.
 - Added quick theme toggle button (Sun/Moon) in sidebar footer.
 - Optimized CSS variables and border calculations for Tailwind compatibility.
 
@@ -30,7 +30,7 @@ description: "Release notes and version history for StrataNote, tracking new fea
 ### Tags Sidebar, Templates Security and I18n Auto-Generation
 
 - Tags Explorer & Sidebar: Added a new Tags tab to sidebar, inline preview chips for tags in document viewer, strict tag search API, and dynamic relationships mapping on the interactive graph.
-- Access Control & Security for Templates: Enforced strict templates access boundaries on backend endpoints (read, update, comments, versions). Non-admin users are restricted to their own subfolders (Templates/<username>/).
+- Access Control & Security for Templates: Enforced strict templates access boundaries on backend endpoints (read, update, comments, versions). Non-admin users are restricted to their own subfolders (`Templates/<username>/`).
 - Templates I18n Auto-Generation: Refactored templates initialization into a standalone module and added default language adaptivity (generating English or Russian defaults based on system settings).
 - SQLite Defaults Constraint Fix: Resolved FOREIGN KEY SQLite constraints on global defaults (user_id = 0) by seeding a dedicated system user record.
 - Superadmin Protection & Delete Lock: Restricted deletion of the primary superadministrator account (admin).
