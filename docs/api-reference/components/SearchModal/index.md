@@ -1,6 +1,7 @@
 ---
-title: "SearchModal Module"
+title: "SearchModal unified search overlay component module"
 sidebarTitle: "SearchModal"
+description: "API reference for the SearchModal component module, the unified overlay for FTS5 full-text, semantic AI, and title search across StrataNote notes."
 ---
 
 [**API Reference**](/api-reference/index)

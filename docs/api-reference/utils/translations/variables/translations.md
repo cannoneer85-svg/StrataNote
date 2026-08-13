@@ -1,3 +1,9 @@
+---
+title: "translations bilingual dictionary constant"
+sidebarTitle: "translations"
+description: "API reference for the translations constant, the StrataNote bilingual dictionary that maps every language code to its key-to-string lookup table."
+---
+
 [**API Reference**](/api-reference/index) / [**translations**](/api-reference/utils/translations/index)
 
 ***
