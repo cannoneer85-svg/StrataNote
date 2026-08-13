@@ -1,6 +1,7 @@
 ---
-title: "SettingsPanel Module"
+title: "SettingsPanel admin dashboards component module"
 sidebarTitle: "SettingsPanel"
+description: "API reference for the SettingsPanel component module, bilingual admin dashboards for user registrations, trash, and MCP local sync configuration."
 ---
 
 [**API Reference**](/api-reference/index)

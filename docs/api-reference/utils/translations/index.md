@@ -1,6 +1,7 @@
 ---
-title: "Translations Utilities Module"
+title: "Translations and i18n utilities module reference"
 sidebarTitle: "translations"
+description: "API reference for the translations utilities module, StrataNote bilingual dictionaries powering on-the-fly English and Russian interface switching."
 ---
 
 [**API Reference**](/api-reference/index)

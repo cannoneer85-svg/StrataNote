@@ -1,7 +1,7 @@
 ---
-title: "API Reference Index"
+title: "StrataNote client API reference index"
 sidebarTitle: "API Index"
-description: "Technical API reference documentation for the StrataNote client-side modules, core React components, and utility functions."
+description: "Auto-generated TypeScript API reference for the StrataNote client, covering core modules, React components, and date, theme, and translation utilities."
 ---
 
 Welcome to the technical API reference index for the **StrataNote** client. This section contains automatically generated documentation extracted from the codebase's JSDoc/TSDoc type signatures and documentation comments.

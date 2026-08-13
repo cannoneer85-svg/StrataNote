@@ -1,3 +1,9 @@
+---
+title: "t translation lookup function reference"
+sidebarTitle: "t"
+description: "API reference for the t() translation function, resolving StrataNote localization keys into English or Russian text with placeholder interpolation."
+---
+
 [**API Reference**](/api-reference/index) / [**translations**](/api-reference/utils/translations/index)
 
 ***

@@ -1,3 +1,9 @@
+---
+title: "formatToMoscowTime UTC-to-MSK date formatter"
+sidebarTitle: "formatToMoscowTime"
+description: "API reference for formatToMoscowTime, a StrataNote helper that converts a UTC date string into Moscow Time (MSK, UTC+3) formatted as DD.MM.YYYY HH:MM:SS."
+---
+
 [**API Reference**](/api-reference/index) / [**date**](/api-reference/utils/date/index)
 
 ***
